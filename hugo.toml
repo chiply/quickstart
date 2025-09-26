@@ -1,8 +1,7 @@
 baseURL = 'https://example.org/'
 languageCode = 'en-us'
 title = 'My New Hugo Site'
-theme = 'ananke'
-
+theme = 'hugo-theme-sk1'
 
 [caches]
   [caches.images]
